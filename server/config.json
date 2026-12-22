@@ -1,6 +1,6 @@
 {
   "printer": "makeid-l1",
-  "device": null,
+  "device": "COM1",
   "media": {
     "type": "diecut",
     "label": null,
